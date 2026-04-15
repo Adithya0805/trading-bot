@@ -1,0 +1,11 @@
+2025-04-14T09:00:01 | INFO     | trading_bot | ============================================================
+2025-04-14T09:00:01 | INFO     | trading_bot | Trading Bot session started — 2025-04-14T09:00:01.000000
+2025-04-14T09:00:01 | INFO     | trading_bot | Log file: /home/user/trading_bot/logs/trading_bot.log
+2025-04-14T09:00:01 | INFO     | trading_bot | ============================================================
+2025-04-14T09:00:01 | INFO     | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.01', 'price': None, 'stop_price': None, 'dry_run': False, 'interactive': False, 'log_level': 'INFO'}
+2025-04-14T09:00:01 | INFO     | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com
+2025-04-14T09:00:02 | INFO     | trading_bot.client | Ping successful — testnet reachable.
+2025-04-14T09:00:02 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1744624802123}
+2025-04-14T09:00:02 | INFO     | trading_bot.client | Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stopPrice=None
+2025-04-14T09:00:03 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/order | status=200 | body={"orderId":3565368,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-abc123","price":"0","avgPrice":"62345.10","origQty":"0.01","executedQty":"0.01","cumQty":"0.01","cumQuote":"623.4510","timeInForce":"GTC","type":"MARKET","side":"BUY","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1744624803456}
+2025-04-14T09:00:03 | INFO     | trading_bot.client | Order placed successfully | orderId=3565368 status=FILLED

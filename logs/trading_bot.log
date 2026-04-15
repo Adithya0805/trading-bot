@@ -1,0 +1,149 @@
+2026-04-15T10:28:21 | INFO     | trading_bot | ============================================================
+2026-04-15T10:28:21 | INFO     | trading_bot | Trading Bot session started — 2026-04-15T04:58:21.703855
+2026-04-15T10:28:21 | INFO     | trading_bot | Log file: D:\trading_bot\logs\trading_bot.log
+2026-04-15T10:28:21 | INFO     | trading_bot | ============================================================
+2026-04-15T10:28:21 | INFO     | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.01', 'price': None, 'stop_price': None, 'dry_run': True, 'interactive': False, 'log_level': 'INFO'}
+2026-04-15T10:28:21 | ERROR    | trading_bot.cli | API credentials not found in environment.
+2026-04-15T10:30:52 | INFO     | trading_bot | ============================================================
+2026-04-15T10:30:52 | INFO     | trading_bot | Trading Bot session started — 2026-04-15T05:00:52.973415
+2026-04-15T10:30:52 | INFO     | trading_bot | Log file: D:\trading_bot\logs\trading_bot.log
+2026-04-15T10:30:52 | INFO     | trading_bot | ============================================================
+2026-04-15T10:30:52 | INFO     | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.01', 'price': None, 'stop_price': None, 'dry_run': True, 'interactive': False, 'log_level': 'INFO'}
+2026-04-15T10:30:52 | INFO     | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com
+2026-04-15T10:30:52 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-04-15T10:30:53 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/ping | status=200 | body={}
+2026-04-15T10:30:53 | INFO     | trading_bot.client | Ping successful — testnet reachable.
+2026-04-15T10:30:53 | INFO     | trading_bot.orders | Dry-run mode: order not sent.
+2026-04-15T10:31:24 | INFO     | trading_bot | ============================================================
+2026-04-15T10:31:24 | INFO     | trading_bot | Trading Bot session started — 2026-04-15T05:01:24.543716
+2026-04-15T10:31:24 | INFO     | trading_bot | Log file: D:\trading_bot\logs\trading_bot.log
+2026-04-15T10:31:24 | INFO     | trading_bot | ============================================================
+2026-04-15T10:31:24 | INFO     | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.01', 'price': None, 'stop_price': None, 'dry_run': False, 'interactive': False, 'log_level': 'INFO'}
+2026-04-15T10:31:24 | INFO     | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com
+2026-04-15T10:31:24 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-04-15T10:31:25 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/ping | status=200 | body={}
+2026-04-15T10:31:25 | INFO     | trading_bot.client | Ping successful — testnet reachable.
+2026-04-15T10:31:25 | INFO     | trading_bot.client | Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stopPrice=None
+2026-04-15T10:31:25 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1776229285363}
+2026-04-15T10:31:25 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/order | status=200 | body={"orderId":13036289554,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"MbmWhgoNzHmqzisc8p3GL4","price":"0.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-04-15T10:31:25 | INFO     | trading_bot.client | Order placed successfully | orderId=13036289554 status=NEW
+2026-04-15T10:31:38 | INFO     | trading_bot | ============================================================
+2026-04-15T10:31:38 | INFO     | trading_bot | Trading Bot session started — 2026-04-15T05:01:38.271329
+2026-04-15T10:31:38 | INFO     | trading_bot | Log file: D:\trading_bot\logs\trading_bot.log
+2026-04-15T10:31:38 | INFO     | trading_bot | ============================================================
+2026-04-15T10:31:38 | INFO     | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': '0.01', 'price': '50000', 'stop_price': None, 'dry_run': False, 'interactive': False, 'log_level': 'INFO'}
+2026-04-15T10:31:38 | INFO     | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com
+2026-04-15T10:31:38 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-04-15T10:31:39 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/ping | status=200 | body={}
+2026-04-15T10:31:39 | INFO     | trading_bot.client | Ping successful — testnet reachable.
+2026-04-15T10:31:39 | INFO     | trading_bot.client | Placing order | symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=50000 stopPrice=None
+2026-04-15T10:31:39 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '50000', 'timeInForce': 'GTC', 'timestamp': 1776229299066}
+2026-04-15T10:31:39 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/order | status=400 | body={"code":-4024,"msg":"Limit price can't be lower than 70636.30."}
+2026-04-15T10:31:39 | ERROR    | trading_bot.client | API error from https://testnet.binancefuture.com/fapi/v1/order: code=-4024 msg=Limit price can't be lower than 70636.30.
+2026-04-15T10:31:39 | ERROR    | trading_bot.orders | API error while placing order: Binance API Error [-4024]: Limit price can't be lower than 70636.30.
+2026-04-15T10:32:03 | INFO     | trading_bot | ============================================================
+2026-04-15T10:32:03 | INFO     | trading_bot | Trading Bot session started — 2026-04-15T05:02:03.997234
+2026-04-15T10:32:03 | INFO     | trading_bot | Log file: D:\trading_bot\logs\trading_bot.log
+2026-04-15T10:32:03 | INFO     | trading_bot | ============================================================
+2026-04-15T10:32:03 | INFO     | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'STOP_MARKET', 'quantity': '0.01', 'price': None, 'stop_price': '55000', 'dry_run': False, 'interactive': False, 'log_level': 'INFO'}
+2026-04-15T10:32:03 | INFO     | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com
+2026-04-15T10:32:03 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-04-15T10:32:04 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/ping | status=200 | body={}
+2026-04-15T10:32:04 | INFO     | trading_bot.client | Ping successful — testnet reachable.
+2026-04-15T10:32:04 | INFO     | trading_bot.client | Placing order | symbol=BTCUSDT side=SELL type=STOP_MARKET qty=0.01 price=None stopPrice=55000
+2026-04-15T10:32:04 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': '0.01', 'stopPrice': '55000', 'timestamp': 1776229324621}
+2026-04-15T10:32:04 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/order | status=400 | body={"code":-4120,"msg":"Order type not supported for this endpoint. Please use the Algo Order API endpoints instead."}
+2026-04-15T10:32:04 | ERROR    | trading_bot.client | API error from https://testnet.binancefuture.com/fapi/v1/order: code=-4120 msg=Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-04-15T10:32:04 | ERROR    | trading_bot.orders | API error while placing order: Binance API Error [-4120]: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-04-15T10:33:52 | INFO     | trading_bot | ============================================================
+2026-04-15T10:33:52 | INFO     | trading_bot | Trading Bot session started — 2026-04-15T05:03:52.325978
+2026-04-15T10:33:52 | INFO     | trading_bot | Log file: D:\trading_bot\logs\trading_bot.log
+2026-04-15T10:33:52 | INFO     | trading_bot | ============================================================
+2026-04-15T10:33:52 | INFO     | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.01', 'price': None, 'stop_price': None, 'dry_run': False, 'interactive': False, 'log_level': 'INFO'}
+2026-04-15T10:33:52 | INFO     | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com
+2026-04-15T10:33:52 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-04-15T10:33:53 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/ping | status=200 | body={}
+2026-04-15T10:33:53 | INFO     | trading_bot.client | Ping successful — testnet reachable.
+2026-04-15T10:33:53 | INFO     | trading_bot.client | Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stopPrice=None
+2026-04-15T10:33:53 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1776229433057}
+2026-04-15T10:33:53 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/order | status=200 | body={"orderId":13036292489,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"Nty8NvoXBTyjnbXnjJZZyN","price":"0.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-04-15T10:33:53 | INFO     | trading_bot.client | Order placed successfully | orderId=13036292489 status=NEW
+2026-04-15T10:34:04 | INFO     | trading_bot | ============================================================
+2026-04-15T10:34:04 | INFO     | trading_bot | Trading Bot session started — 2026-04-15T05:04:04.919749
+2026-04-15T10:34:04 | INFO     | trading_bot | Log file: D:\trading_bot\logs\trading_bot.log
+2026-04-15T10:34:04 | INFO     | trading_bot | ============================================================
+2026-04-15T10:34:04 | INFO     | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': '0.01', 'price': '50000', 'stop_price': None, 'dry_run': False, 'interactive': False, 'log_level': 'INFO'}
+2026-04-15T10:34:04 | INFO     | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com
+2026-04-15T10:34:04 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-04-15T10:34:05 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/ping | status=200 | body={}
+2026-04-15T10:34:05 | INFO     | trading_bot.client | Ping successful — testnet reachable.
+2026-04-15T10:34:05 | INFO     | trading_bot.client | Placing order | symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=50000 stopPrice=None
+2026-04-15T10:34:05 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '50000', 'timeInForce': 'GTC', 'timestamp': 1776229445689}
+2026-04-15T10:34:05 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/order | status=400 | body={"code":-4024,"msg":"Limit price can't be lower than 70656.94."}
+2026-04-15T10:34:05 | ERROR    | trading_bot.client | API error from https://testnet.binancefuture.com/fapi/v1/order: code=-4024 msg=Limit price can't be lower than 70656.94.
+2026-04-15T10:34:05 | ERROR    | trading_bot.orders | API error while placing order: Binance API Error [-4024]: Limit price can't be lower than 70656.94.
+2026-04-15T10:34:20 | INFO     | trading_bot | ============================================================
+2026-04-15T10:34:20 | INFO     | trading_bot | Trading Bot session started — 2026-04-15T05:04:20.296870
+2026-04-15T10:34:20 | INFO     | trading_bot | Log file: D:\trading_bot\logs\trading_bot.log
+2026-04-15T10:34:20 | INFO     | trading_bot | ============================================================
+2026-04-15T10:34:20 | INFO     | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'STOP_MARKET', 'quantity': '0.01', 'price': None, 'stop_price': '55000', 'dry_run': False, 'interactive': False, 'log_level': 'INFO'}
+2026-04-15T10:34:20 | INFO     | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com
+2026-04-15T10:34:20 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-04-15T10:34:21 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/ping | status=200 | body={}
+2026-04-15T10:34:21 | INFO     | trading_bot.client | Ping successful — testnet reachable.
+2026-04-15T10:34:21 | INFO     | trading_bot.client | Placing order | symbol=BTCUSDT side=SELL type=STOP_MARKET qty=0.01 price=None stopPrice=55000
+2026-04-15T10:34:21 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': '0.01', 'stopPrice': '55000', 'timestamp': 1776229461234}
+2026-04-15T10:34:21 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/order | status=400 | body={"code":-4120,"msg":"Order type not supported for this endpoint. Please use the Algo Order API endpoints instead."}
+2026-04-15T10:34:21 | ERROR    | trading_bot.client | API error from https://testnet.binancefuture.com/fapi/v1/order: code=-4120 msg=Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-04-15T10:34:21 | ERROR    | trading_bot.orders | API error while placing order: Binance API Error [-4120]: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-04-15T10:37:00 | INFO     | trading_bot | ============================================================
+2026-04-15T10:37:00 | INFO     | trading_bot | Trading Bot session started — 2026-04-15T05:07:00.400778
+2026-04-15T10:37:00 | INFO     | trading_bot | Log file: D:\trading_bot\logs\trading_bot.log
+2026-04-15T10:37:00 | INFO     | trading_bot | ============================================================
+2026-04-15T10:37:00 | INFO     | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': '0.01', 'price': '75000', 'stop_price': None, 'dry_run': False, 'interactive': False, 'log_level': 'INFO'}
+2026-04-15T10:37:00 | INFO     | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com
+2026-04-15T10:37:00 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-04-15T10:37:00 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/ping | status=200 | body={}
+2026-04-15T10:37:00 | INFO     | trading_bot.client | Ping successful — testnet reachable.
+2026-04-15T10:37:00 | INFO     | trading_bot.client | Placing order | symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=75000 stopPrice=None
+2026-04-15T10:37:00 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '75000', 'timeInForce': 'GTC', 'timestamp': 1776229620951}
+2026-04-15T10:37:01 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/order | status=200 | body={"orderId":13036295882,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"Rbjug3NgNQ0ETjVpGByCc7","price":"75000.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"up
+2026-04-15T10:37:01 | INFO     | trading_bot.client | Order placed successfully | orderId=13036295882 status=NEW
+2026-04-15T10:37:10 | INFO     | trading_bot | ============================================================
+2026-04-15T10:37:10 | INFO     | trading_bot | Trading Bot session started — 2026-04-15T05:07:10.050868
+2026-04-15T10:37:10 | INFO     | trading_bot | Log file: D:\trading_bot\logs\trading_bot.log
+2026-04-15T10:37:10 | INFO     | trading_bot | ============================================================
+2026-04-15T10:37:10 | INFO     | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'STOP', 'quantity': '0.01', 'price': '60000', 'stop_price': '62000', 'dry_run': False, 'interactive': False, 'log_level': 'INFO'}
+2026-04-15T10:37:10 | INFO     | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com
+2026-04-15T10:37:10 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-04-15T10:37:10 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/ping | status=200 | body={}
+2026-04-15T10:37:10 | INFO     | trading_bot.client | Ping successful — testnet reachable.
+2026-04-15T10:37:10 | ERROR    | trading_bot.orders | Validation error: Order type 'STOP' is invalid. Choose from: LIMIT, MARKET, STOP_MARKET.
+2026-04-15T10:41:40 | INFO     | trading_bot | ============================================================
+2026-04-15T10:41:40 | INFO     | trading_bot | Trading Bot session started — 2026-04-15T05:11:40.533758
+2026-04-15T10:41:40 | INFO     | trading_bot | Log file: D:\trading_bot\logs\trading_bot.log
+2026-04-15T10:41:40 | INFO     | trading_bot | ============================================================
+2026-04-15T10:41:40 | INFO     | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'STOP', 'quantity': '0.01', 'price': '60000', 'stop_price': '62000', 'dry_run': False, 'interactive': False, 'log_level': 'INFO'}
+2026-04-15T10:41:40 | INFO     | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com
+2026-04-15T10:41:40 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-04-15T10:41:41 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/ping | status=200 | body={}
+2026-04-15T10:41:41 | INFO     | trading_bot.client | Ping successful — testnet reachable.
+2026-04-15T10:41:41 | INFO     | trading_bot.client | Placing order | symbol=BTCUSDT side=SELL type=STOP qty=0.01 price=60000 stopPrice=None
+2026-04-15T10:41:41 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': '0.01', 'stopPrice': None, 'price': '60000', 'timeInForce': 'GTC', 'timestamp': 1776229901439}
+2026-04-15T10:41:41 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/order | status=400 | body={"code":-1022,"msg":"Signature for this request is not valid."}
+2026-04-15T10:41:41 | ERROR    | trading_bot.client | API error from https://testnet.binancefuture.com/fapi/v1/order: code=-1022 msg=Signature for this request is not valid.
+2026-04-15T10:41:41 | ERROR    | trading_bot.orders | API error while placing order: Binance API Error [-1022]: Signature for this request is not valid.
+2026-04-15T10:47:14 | INFO     | trading_bot | ============================================================
+2026-04-15T10:47:14 | INFO     | trading_bot | Trading Bot session started — 2026-04-15T05:17:14.820317
+2026-04-15T10:47:14 | INFO     | trading_bot | Log file: D:\trading_bot\logs\trading_bot.log
+2026-04-15T10:47:14 | INFO     | trading_bot | ============================================================
+2026-04-15T10:47:14 | INFO     | trading_bot.cli | CLI args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'STOP', 'quantity': '0.01', 'price': '60000', 'stop_price': '62000', 'dry_run': False, 'interactive': False, 'log_level': 'INFO'}
+2026-04-15T10:47:14 | INFO     | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com
+2026-04-15T10:47:14 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-04-15T10:47:15 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/ping | status=200 | body={}
+2026-04-15T10:47:15 | INFO     | trading_bot.client | Ping successful — testnet reachable.
+2026-04-15T10:47:15 | INFO     | trading_bot.client | Placing order | symbol=BTCUSDT side=SELL type=STOP qty=0.01 price=60000 stopPrice=62000
+2026-04-15T10:47:15 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': '0.01', 'stopPrice': '62000', 'price': '60000', 'timeInForce': 'GTC', 'timestamp': 1776230235542}
+2026-04-15T10:47:15 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/order | status=400 | body={"code":-4120,"msg":"Order type not supported for this endpoint. Please use the Algo Order API endpoints instead."}
+2026-04-15T10:47:15 | ERROR    | trading_bot.client | API error from https://testnet.binancefuture.com/fapi/v1/order: code=-4120 msg=Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-04-15T10:47:15 | ERROR    | trading_bot.orders | API error while placing order: Binance API Error [-4120]: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.

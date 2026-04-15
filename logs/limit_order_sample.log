@@ -1,0 +1,11 @@
+2025-04-14T09:05:11 | INFO     | trading_bot | ============================================================
+2025-04-14T09:05:11 | INFO     | trading_bot | Trading Bot session started — 2025-04-14T09:05:11.000000
+2025-04-14T09:05:11 | INFO     | trading_bot | Log file: /home/user/trading_bot/logs/trading_bot.log
+2025-04-14T09:05:11 | INFO     | trading_bot | ============================================================
+2025-04-14T09:05:11 | INFO     | trading_bot.cli | CLI args: {'symbol': 'ETHUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': '0.1', 'price': '3200', 'stop_price': None, 'dry_run': False, 'interactive': False, 'log_level': 'INFO'}
+2025-04-14T09:05:11 | INFO     | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com
+2025-04-14T09:05:12 | INFO     | trading_bot.client | Ping successful — testnet reachable.
+2025-04-14T09:05:12 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.1', 'price': '3200', 'timeInForce': 'GTC', 'timestamp': 1744625112456}
+2025-04-14T09:05:12 | INFO     | trading_bot.client | Placing order | symbol=ETHUSDT side=SELL type=LIMIT qty=0.1 price=3200 stopPrice=None
+2025-04-14T09:05:12 | DEBUG    | trading_bot.client | Response https://testnet.binancefuture.com/fapi/v1/order | status=200 | body={"orderId":3565401,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"x-def456","price":"3200","avgPrice":"0","origQty":"0.1","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1744625112789}
+2025-04-14T09:05:12 | INFO     | trading_bot.client | Order placed successfully | orderId=3565401 status=NEW
